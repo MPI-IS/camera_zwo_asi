@@ -2,14 +2,14 @@ import copy
 import typing
 import cv2
 import numpy as np
-import nptyping as npt
+import numpy.typing as npt
 from pathlib import Path
 from camera_zwo_asi.bindings import ImageType
 
-FlattenData = npt.NDArray[npt.Shape["1"], npt.UInt8]
-UINT8ImageData = npt.NDArray[npt.Shape["*,*"], npt.UInt8]
-UINT16ImageData = npt.NDArray[npt.Shape["*,*"], npt.UInt16]
-UINT8RGBImageData = npt.NDArray[npt.Shape["*,*,3"], npt.UInt8]
+FlattenData = npt.NDArray[np.uint8]
+UINT8ImageData = npt.NDArray[np.uint8]
+UINT16ImageData = npt.NDArray[np.uint16]
+UINT8RGBImageData = npt.NDArray[np.uint8]
 ImageData = typing.Union[UINT8ImageData, UINT16ImageData, UINT8RGBImageData]
 
 
